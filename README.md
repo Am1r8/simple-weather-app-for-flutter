@@ -1,26 +1,18 @@
-# Weather App
+# Weather app for Flutter
 
-A weather app built with Flutter that shows you accurate hourly, daily, and weekly forecasts.
+A phone app that shows the weather where you are, with an hourly forecast and the next seven days. You can also search for a city.
 
-## Features
+The app is [FlutterWeather](https://github.com/ArizArmeidi/FlutterWeather) by ArizArmeidi, from 2021. This is my copy from December 2022.
 
-- Beautiful and cute design
-- Accurate weather data from multiple sources
-- Hourly, daily, and weekly forecasts
-- Ability to add multiple locations and switch between them easily
+**It doesn't run as it is.** It needs a Flutter version from before Dart 3 (3.7 or older), and the hourly and weekly forecasts use an OpenWeather address, One Call 2.5, that has been retired. The original has had updates since.
 
-## Getting Started
+## If you want to try it
 
-To get started with the Weather App, you will need to have Flutter installed on your machine. You can find instructions on how to install Flutter on the [Flutter website](https://flutter.dev/docs/get-started/install).
+1. Get a key from [OpenWeather](https://openweathermap.org/api).
+2. Put it in `apiKey` in `simple_weather/lib/provider/weatherProvider.dart`.
+3. Change the One Call address in the same file to one your key can use.
+4. Inside the `simple_weather` folder, run `flutter pub get` and then `flutter run`.
 
-Once you have Flutter set up, you can clone this repository and run the following command to run the app on your device:
+It wasn't run in December 2026.
 
-flutter run
-
-## Disclaimer
-
-This app is provided as is and is intended for personal use only. Use at your own risk.
-
-
-
-Created By AlPHA With ❤️
+Amir Soleimanian
